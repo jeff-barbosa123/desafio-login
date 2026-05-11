@@ -1,0 +1,24 @@
+{
+  "name": "desafio-login",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "mocha test/*.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeff-barbosa123/desafio-login.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jeff-barbosa123/desafio-login/issues"
+  },
+  "homepage": "https://github.com/jeff-barbosa123/desafio-login#readme",
+  "description": "",
+  "dependencies": {
+    "mocha": "^11.7.5"
+  }
+}
